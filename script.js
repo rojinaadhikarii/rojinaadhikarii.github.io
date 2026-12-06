@@ -1,86 +1,49 @@
-const yearElement = document.querySelector("#year");
+const copyrightYear = new Date().getFullYear();
 
-if (yearElement) {
-    yearElement.textContent = new Date().getFullYear();
+for (const element of document.querySelectorAll("[data-year]")) {
+    element.textContent = String(copyrightYear);
 }
 
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
+function typeHeading(heading) {
+    if (reducedMotion.matches) return;
+    const source = heading.querySelector("[data-typing-source]");
+    const output = heading.querySelector(".typing-output");
+    const characters = Array.from(source.textContent);
+    let visibleCount = 0;
 
-const typingItems = [
-    {
-        element: document.querySelector("#typing-greeting"),
-        text: "hi, i'm rojina.",
-        speed: 40
-    },
-    {
-        element: document.querySelector("#typing-line-1"),
-        text: "i'm a sophomore at mit studying computer science & artificial intelligence (6-4) and mathematical economics (14-2).",
-        speed: 12
-    },
-    {
-        element: document.querySelector("#typing-line-2"),
-        text: "i build software, ai systems, and data pipelines, with a focus on turning complex technical problems into useful, real-world solutions.",
-        speed: 12
-    }
-];
-
-
-
-function typeText(element, text, speed) {
-    return new Promise((resolve) => {
-
-        if (!element) {
-            resolve();
+    function typeNextCharacter() {
+        if (reducedMotion.matches || visibleCount === characters.length) {
+            heading.classList.remove("is-typing");
             return;
         }
 
-        element.classList.add("typing-active");
+        visibleCount += 1;
+        output.textContent = characters.slice(0, visibleCount).join("");
+        window.setTimeout(typeNextCharacter, 64);
+    }
 
-        let index = 0;
-
-        function typeNextCharacter() {
-
-            if (index < text.length) {
-
-                element.textContent += text.charAt(index);
-
-                index++;
-
-                setTimeout(
-                    typeNextCharacter,
-                    speed
-                );
-
-            } else {
-
-                element.classList.remove("typing-active");
-
-                resolve();
-
-            }
-        }
-
-        typeNextCharacter();
-    });
+    heading.classList.add("is-typing");
+    typeNextCharacter();
 }
 
+const headingsOnView = document.querySelectorAll(".typing-heading[data-type-on-view]");
 
-async function runTypingAnimation() {
+if (headingsOnView.length && !reducedMotion.matches && "IntersectionObserver" in window) {
+    const observer = new window.IntersectionObserver((entries) => {
+        for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            observer.unobserve(entry.target);
+            typeHeading(entry.target);
+        }
+    }, { threshold: 0.5 });
 
-    for (const item of typingItems) {
-
-        await typeText(
-            item.element,
-            item.text,
-            item.speed
-        );
-
-        await new Promise((resolve) => {
-            setTimeout(resolve, 100);
-        });
-
+    for (const heading of headingsOnView) {
+        observer.observe(heading);
     }
 }
 
-
-runTypingAnimation();
+for (const heading of document.querySelectorAll(".typing-heading:not([data-type-on-view])")) {
+    typeHeading(heading);
+}

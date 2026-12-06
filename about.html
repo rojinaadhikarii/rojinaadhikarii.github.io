@@ -1,53 +1,49 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="Rojina Adhikari's portfolio" name="description"/>
-<title>Rojina Adhikari</title>
-<link href="style.css" rel="stylesheet"/>
-<script defer="" src="script.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meet Rojina Adhikari, an MIT student working in software engineering, applied AI, and data.">
+  <title>About | Rojina Adhikari</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-<!-- header -->
-<header class="site-header">
-<a class="name" href="index.html">Rojina Adhikari</a>
-<nav aria-label="Main navigation">
-<a href="index.html">experience</a>
-<a aria-current="page" href="about.html">about</a>
-<a href="mailto:rojina@mit.edu">contact</a>
-<a href="assets/resume.pdf" rel="noopener noreferrer" target="_blank">
-                resume
-            </a>
-</nav>
-</header>
-<!-- about -->
-<main>
-<section class="about">
-<h1>hi, i'm rojina!</h1>
-<p class="pronouns">[she/her]</p>
-<p>i'm a sophomore at mit studying computer science &amp; artificial intelligence (6-4) and mathematical economics (14-2). i enjoy building software that brings together machine learning, data, and thoughtful user experiences.</p>
-<p>recently, i've been working on ai pipelines for policy research at mit economics, data infrastructure for healthcare innovation research, and full-stack projects like flow state and rola. i'm especially interested in building systems that are both technically rigorous and genuinely useful.</p>
-<p>outside of programming, i enjoy reading (especially mysteries!), going to the gym, and traveling with friends.</p>
-<p>i'm interested in software engineering and ai/ml internship opportunities, and always happy to connect. <a href="https://www.linkedin.com/in/rojinaadhikarii" rel="noopener noreferrer" target="_blank">
-                    let's connect.
-                </a>
-</p>
-</section>
-</main>
-<!-- footer -->
-<footer>
-<div class="social-links">
-<a href="https://github.com/rojinaadhikarii" rel="noopener noreferrer" target="_blank">
-                github
-            </a>
-<a href="https://www.linkedin.com/in/rojinaadhikarii" rel="noopener noreferrer" target="_blank">
-                linkedin
-            </a>
-<a href="mailto:rojina@mit.edu">email</a>
-</div>
-<p>© <span id="year"></span> rojina adhikari</p>
-</footer>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="index.html">Rojina Adhikari</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html#projects">Work</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a class="resume-link" href="assets/resume.pdf">Résumé <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero about" aria-labelledby="about-title">
+      <h1 id="about-title" class="typing-heading">
+        <span data-typing-source>about me</span>
+        <span class="typing-output" aria-hidden="true"></span>
+      </h1>
+      <p>I’m Rojina (she/her), an MIT student studying Computer Science and Artificial Intelligence and Mathematical Economics.</p>
+    </section>
+    <div class="about-copy">
+      <p>I enjoy the parts of engineering where I can move between understanding a problem, building a system, and seeing how people use it. Currently, as an undergraduate researcher at MIT's Department of Economics, that means making it easier for researchers to trace an extracted policy back to the original document.</p>
+      <p>Outside of coding, I like reading mysteries, going to the gym, and traveling with friends.</p>
+      <p>I’m interested in software engineering and applied AI and ML internships. If you’d like to talk about my work or a role or just chat, I’d love to hear from you.</p>
+      <div class="links">
+        <a class="button" href="mailto:rojina@mit.edu">Email me</a>
+        <a href="index.html#projects">See my work</a>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer wrap">
+    <p>© <span data-year>2026</span> Rojina Adhikari</p>
+    <nav aria-label="Social links">
+      <a href="mailto:rojina@mit.edu">Email</a>
+      <a href="https://github.com/rojinaadhikarii">GitHub</a>
+      <a href="https://www.linkedin.com/in/rojinaadhikarii">LinkedIn</a>
+    </nav>
+  </footer>
 </body>
 </html>
