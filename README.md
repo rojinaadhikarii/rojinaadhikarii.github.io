@@ -1,4 +1,4 @@
-# Rojina Adhikari · Portfolio
+# Rojina Adhikari's Portfolio
 
 [Visit my portfolio](https://rojinaadhikarii.github.io/)
 
