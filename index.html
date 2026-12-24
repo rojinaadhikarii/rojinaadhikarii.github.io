@@ -8,58 +8,168 @@
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
-<body>
+<body id="top" data-page="home">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header wrap">
-    <a class="wordmark" href="index.html">Rojina Adhikari</a>
-    <nav aria-label="Main navigation">
-      <a href="index.html#projects">Work</a>
-      <a href="index.html#experience">Experience</a>
-      <a href="about.html">About</a>
-      <a class="resume-link" href="assets/resume.pdf">Résumé <span aria-hidden="true">↗</span></a>
-    </nav>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="wordmark" href="index.html" aria-label="Rojina Adhikari — home">
+        <span class="monogram" aria-hidden="true">ra.</span>
+        <span class="brand-name">rojina adhikari</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">
+        menu <span aria-hidden="true">+</span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="index.html#education" data-section-link="education">Education</a>
+        <a href="index.html#experience" data-section-link="experience">Experience</a>
+        <a href="index.html#projects" data-section-link="projects">Projects</a>
+        <a href="about.html">About</a>
+        <a class="nav-resume" href="assets/resume.pdf">Résumé <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
   </header>
   <main id="main" class="wrap">
-    <section class="hero" aria-labelledby="intro-title">
-      <h1 id="intro-title" class="typing-heading">
-        <span data-typing-source>hi, i’m rojina.</span>
-        <span class="typing-output" aria-hidden="true"></span>
-      </h1>
-      <p>I study AI and mathematical economics at MIT. I like building software people can use, from figuring out how the system should work to designing what people interact with.</p>
-      <div class="links">
-        <a class="button" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
-        <a href="mailto:rojina@mit.edu">Get in touch</a>
+    <section class="hero" aria-labelledby="intro-title" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow hero-kicker">AI &amp; mathematical economics at MIT</p>
+        <h1 id="intro-title" class="typing-heading">
+          <span data-typing-source>hi, i’m rojina.</span>
+          <span class="typing-output" aria-hidden="true"></span>
+        </h1>
+        <p class="hero-description">I like building software people can use, from figuring out how the system should work to designing what people interact with.</p>
+        <div class="links hero-actions">
+          <a class="button" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="about.html">A little about me <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <aside class="hero-aside" aria-label="What I'm doing now">
+        <div class="index-card">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> currently</p>
+          <h2>building &amp;<br>learning.</h2>
+          <div class="now-item">
+            <span>researching</span>
+            <a href="#projects">AI at MIT Economics <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="now-item">
+            <span>up next</span>
+            <a href="#experience">Welldoc · Jan 2027 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="availability">Seeking summer 2027 internships</div>
+        </div>
+      </aside>
+    </section>
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="section-heading">
+        <h2 id="education-title">education</h2>
+        <span class="section-rule" aria-hidden="true"></span>
+      </div>
+      <article class="education-card reveal">
+        <div class="school-mark" aria-hidden="true">mit</div>
+        <div class="school-copy">
+          <p class="eyebrow">cambridge, massachusetts</p>
+          <h3>Massachusetts Institute of Technology</h3>
+          <p>Computer Science and Artificial Intelligence (6-4) &amp; Mathematical Economics (14-2)</p>
+        </div>
+        <p class="graduation">Expected<br><strong>May 2029</strong></p>
+      </article>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <h2 id="experience-title" class="typing-heading" data-type-on-view>
+          <span data-typing-source>experience</span>
+          <span class="typing-output" aria-hidden="true"></span>
+        </h2><span class="section-rule" aria-hidden="true"></span>
+      </div>
+      <div class="experience">
+        <article class="experience-item reveal">
+          <div class="experience-meta"><p class="date">January 2027 · Incoming</p><p class="organization">Welldoc</p></div>
+          <div class="experience-body"><h3>AI/ML Engineering Intern</h3>
+          <p>I’ll build retrieval-augmented agents in LangGraph and evaluate task completion and grounding in clinical workflows.</p></div>
+        </article>
+        <article class="experience-item reveal">
+          <div class="experience-meta"><p class="date">August 2026 – Present</p><p class="organization">MIT Department of Economics</p></div>
+          <div class="experience-body"><h3>AI Engineering Researcher</h3>
+          <p>I develop extraction, source validation, and classification pipelines for policy research.</p></div>
+        </article>
+        <article class="experience-item reveal">
+          <div class="experience-meta"><p class="date">August – October 2026</p><p class="organization">MIT linQ · Institute for Medical Engineering and Sciences</p></div>
+          <div class="experience-body"><h3>Data Science &amp; Outcomes Researcher</h3>
+          <p>I build SQL, Snowflake, and Airtable pipelines to standardize data from multiple sources for healthcare innovation research and reporting.</p></div>
+        </article>
+        <article class="experience-item reveal">
+          <div class="experience-meta"><p class="date">June – August 2026</p><p class="organization">MassHealth Analytics</p></div>
+          <div class="experience-body"><h3>Data &amp; AI Engineering Intern</h3>
+          <p>I built a Python and Selenium pipeline that standardized Tableau metadata for analysts across 12 public-sector agencies. I also built AWS workflows for document extraction, record reconciliation, and natural-language querying.</p></div>
+        </article>
+        <article class="experience-item reveal">
+          <div class="experience-meta"><p class="date">September 2025 – June 2026</p><p class="organization">MIT Senseable City Lab</p></div>
+          <div class="experience-body"><h3>Data Science &amp; AI Undergraduate Researcher</h3>
+          <p>I developed simulation pipelines for 1M+ housing configurations and studied how geospatial ML models generalize across regions.</p></div>
+        </article>
+        <article class="experience-item reveal">
+          <div class="experience-meta"><p class="date">April 2024 – May 2025</p><p class="organization">i2E, Inc.</p></div>
+          <div class="experience-body"><h3>Data Science Intern</h3>
+          <p>I analyzed financial and operational data from 10+ startups to support investment due diligence and identify opportunities for automation.</p></div>
+        </article>
+        <article class="experience-item reveal">
+          <div class="experience-meta"><p class="date">April – October 2024</p><p class="organization">University of Tulsa Center for Real Estate Studies</p></div>
+          <div class="experience-body"><h3>Economics Student Researcher</h3>
+          <p>I used GIS and regression analysis to develop three real estate policy recommendations.</p>
+          <p class="experience-link"><a href="https://utulsa.edu/news/turc-students-examine-tulsa-housing-issues/">
+          Read about our research <span aria-hidden="true">↗</span>
+    </a></p></div>
+        </article>
       </div>
     </section>
 
     <section class="section" id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Selected work</h2>
+      <div class="section-heading"><h2 id="projects-title">selected work</h2><span class="section-rule" aria-hidden="true"></span></div>
       <div class="projects">
-        <article class="project featured">
-          <p class="eyebrow">MIT Department of Economics · Applied AI research</p>
+        <article class="project reveal">
+          <div class="project-visual policy-visual" aria-label="Illustration of the policy extraction pipeline">
+            <div class="visual-title"><span>policy documents</span><strong>17M+</strong></div>
+            <div class="pipeline"><span>source</span><span aria-hidden="true">→</span><span>extract</span><span aria-hidden="true">→</span><span>validate</span></div>
+            <div class="visual-note"><span class="check" aria-hidden="true">✓</span> traceable policy records</div>
+          </div>
+          <div class="project-content">
+            <p class="eyebrow">MIT Department of Economics · Applied AI research</p>
           <h3>Mapping the World’s Policies</h3>
           <p>I build locally hosted LLM pipelines that turn policy documents into structured records and trace each record back to its source. The project draws on a corpus of 17M+ documents.</p>
-          <p class="stack">Python · Qwen 3 8B · Jina embeddings</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>Qwen 3 8B</li><li>Jina embeddings</li></ul>
           <details class="project-details">
             <summary>How source tracing works</summary>
             <p>The extraction pipeline turns document text into structured policy records with supporting quotes. A validation step checks those records against the source, and embeddings help classify the extracted policies.</p>
           </details>
+          </div>
         </article>
-        <article class="project">
-          <p class="eyebrow">MIT Sandbox Innovation Fund</p>
+        <article class="project reveal">
+          <div class="project-visual rola-visual" aria-label="Illustration of Rola's recommendation inputs">
+            <div class="visual-title"><span>personalized recommendations</span><strong>rola.</strong></div>
+            <div class="recommendation-inputs"><span>preferences</span><span>facial features</span><span>ingredients</span></div>
+            <div class="visual-note">↓ ranked matches</div>
+          </div>
+          <div class="project-content">
+            <p class="eyebrow">MIT Sandbox Innovation Fund</p>
           <h3>Rola</h3>
           <p>I co-founded Rola and build its recommendation system, which ranks beauty products using facial features, user preferences, and ingredient restrictions. The project received MIT Sandbox seed funding.</p>
-          <p class="stack">OpenCV · PostgreSQL</p>
+          <ul class="tags" aria-label="Technologies"><li>OpenCV</li><li>PostgreSQL</li></ul>
           <details class="project-details">
             <summary>How recommendations work</summary>
             <p>OpenCV extracts facial features from an image. The recommendation system combines those features with preferences and ingredient restrictions to rank products from a PostgreSQL catalog.</p>
           </details>
+          </div>
         </article>
-        <article class="project">
-          <p class="eyebrow">MIT web.lab</p>
+        <article class="project reveal">
+          <div class="project-visual map-visual" aria-label="Conceptual illustration of a map showing study spaces">
+            <div class="map-panel" aria-hidden="true"><span class="map-pin pin-one"></span><span class="map-pin pin-two"></span><span class="map-pin pin-three"></span><span class="map-pin pin-four"></span></div>
+            <div class="map-caption"><strong>flow state.</strong><span>find your study spot</span></div>
+          </div>
+          <div class="project-content">
+            <p class="eyebrow">MIT web.lab</p>
           <h3>Flow State</h3>
           <p>My team built a campus study-space finder with an interactive map, search, amenity filters, reviews, and saved spots.</p>
-          <p class="stack">React · Node.js · Express · MongoDB · React Leaflet</p>
+          <ul class="tags" aria-label="Technologies"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>React Leaflet</li></ul>
           <div class="links">
             <a href="https://megna10-rojinaadhikarii-6.onrender.com/">Try Flow State ↗</a>
             <a href="https://github.com/weblab-class/megna10-rojinaadhikarii">View Flow State code ↗</a>
@@ -68,86 +178,57 @@
             <summary>How the map and feed stay in sync</summary>
             <p>The React discovery page uses the same filtered list for the Leaflet map and the study-space feed. Express and MongoDB handle saved spots and reviews, and Google sign-in connects bookmarks to each user’s account.</p>
           </details>
+          </div>
         </article>
-        <article class="project">
-          <p class="eyebrow">MIT Assistive Technology Club</p>
+        <article class="project reveal">
+          <div class="project-visual gaming-visual" aria-label="Illustration of speech-enabled adaptive gaming">
+            <div class="visual-title"><span>accessible gaming</span><strong>voice → play</strong></div>
+            <div class="waveform" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="visual-note">speech → controller inputs</div>
+          </div>
+          <div class="project-content">
+            <p class="eyebrow">MIT Assistive Technology Club</p>
           <h3>Adaptive Gaming Controller</h3>
           <p>I helped build a gaming assistant for players with limited mobility. It interprets live gameplay and turns spoken commands into controller inputs.</p>
-          <p class="stack">Python · FastAPI · OpenCV · OpenAI vision and speech · Piper TTS</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>OpenCV</li><li>OpenAI vision and speech</li><li>Piper TTS</li></ul>
           <details class="project-details">
             <summary>How voice controls work</summary>
             <p>The app combines live screen capture, vision and speech models, and a Python/FastAPI backend. Spoken commands are translated into controller inputs so players can interact with the game by voice.</p>
           </details>
+          </div>
         </article>
       </div>
     </section>
 
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <h2 id="experience-title" class="typing-heading" data-type-on-view>
-        <span data-typing-source>experience</span>
-        <span class="typing-output" aria-hidden="true"></span>
-      </h2>
-      <div class="experience">
-        <article>
-          <p class="date">January 2027 · Incoming</p>
-          <div><h3>AI/ML Engineering Intern</h3><p class="organization">Welldoc</p>
-          <p>I’ll build retrieval-augmented agents in LangGraph and evaluate task completion and grounding in clinical workflows.</p></div>
-        </article>
-        <article>
-          <p class="date">August 2026 – Present</p>
-          <div><h3>AI Engineering Researcher</h3><p class="organization">MIT Department of Economics</p>
-          <p>I develop extraction, source validation, and classification pipelines for policy research.</p></div>
-        </article>
-        <article>
-          <p class="date">August – October 2026</p>
-          <div><h3>Data Science &amp; Outcomes Researcher</h3><p class="organization">MIT linQ · Institute for Medical Engineering and Sciences</p>
-          <p>I build SQL, Snowflake, and Airtable pipelines to standardize data from multiple sources for healthcare innovation research and reporting.</p></div>
-        </article>
-        <article>
-          <p class="date">June – August 2026</p>
-          <div><h3>Data &amp; AI Engineering Intern</h3><p class="organization">MassHealth Analytics</p>
-          <p>I built a Python and Selenium pipeline that standardized Tableau metadata for analysts across 12 public-sector agencies. I also built AWS workflows for document extraction, record reconciliation, and natural-language querying.</p></div>
-        </article>
-        <article>
-          <p class="date">September 2025 – June 2026</p>
-          <div><h3>Data Science &amp; AI Undergraduate Researcher</h3><p class="organization">MIT Senseable City Lab</p>
-          <p>I developed simulation pipelines for 1M+ housing configurations and studied how geospatial ML models generalize across regions.</p></div>
-        </article>
-        <article>
-          <p class="date">April 2024 – May 2025</p>
-          <div><h3>Data Science Intern</h3><p class="organization">i2E, Inc.</p>
-          <p>I analyzed financial and operational data from 10+ startups to support investment due diligence and identify opportunities for automation.</p></div>
-        </article>
-        <article>
-          <p class="date">April – October 2024</p>
-          <div><h3>Economics Student Researcher</h3><p class="organization">University of Tulsa Center for Real Estate Studies</p>
-          <p>I used GIS and regression analysis to develop three real estate policy recommendations.</p></div>
-          <p><a href="https://utulsa.edu/news/turc-students-examine-tulsa-housing-issues/">
-          Read about our research <span aria-hidden="true">↗</span>
-    </a>
-  </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="education" aria-labelledby="education-title">
-      <h2 id="education-title">Education</h2>
-      <h3>Massachusetts Institute of Technology</h3>
-      <p>Computer Science and Artificial Intelligence (6-4) and Mathematical Economics (14-2) · Expected May 2029</p>
-    </section>
     <section class="section" id="skills" aria-labelledby="skills-title">
-      <h2 id="skills-title">Skills</h2>
-      <p><strong>Languages and libraries</strong><br>Python, SQL, Java, JavaScript, TypeScript, R, HTML/CSS, MATLAB, NumPy, pandas, PyTorch</p>
-      <p><strong>Frameworks and tools</strong><br>MERN, FastAPI, OpenCV, Selenium, PostgreSQL, AWS, Snowflake, Tableau, Git, Figma, Bash, Excel</p>
+      <div class="section-heading"><h2 id="skills-title">skills</h2><span class="section-rule" aria-hidden="true"></span></div>
+      <div class="skill-grid">
+        <article class="skill-card reveal"><h3>languages &amp; libraries</h3>
+          <ul class="tags"><li>Python</li><li>SQL</li><li>Java</li><li>JavaScript</li><li>TypeScript</li><li>R</li><li>HTML/CSS</li><li>MATLAB</li><li>NumPy</li><li>pandas</li><li>PyTorch</li></ul>
+        </article>
+        <article class="skill-card reveal"><h3>frameworks &amp; tools</h3>
+          <ul class="tags"><li>MERN</li><li>FastAPI</li><li>OpenCV</li><li>Selenium</li><li>PostgreSQL</li><li>AWS</li><li>Snowflake</li><li>Tableau</li><li>Git</li><li>Figma</li><li>Bash</li><li>Excel</li></ul>
+        </article>
+      </div>
     </section>
   </main>
-  <footer class="site-footer wrap">
-    <p>© <span data-year>2026</span> Rojina Adhikari</p>
-    <nav aria-label="Social links">
-      <a href="mailto:rojina@mit.edu">Email</a>
-      <a href="https://github.com/rojinaadhikarii">GitHub</a>
-      <a href="https://www.linkedin.com/in/rojinaadhikarii">LinkedIn</a>
-    </nav>
+  <footer class="site-footer wrap" id="contact">
+    <div class="contact-panel">
+      <div>
+        <h2>let’s connect.</h2>
+        <p>I'm interested in summer 2027 software engineering and applied AI/ML opportunities. I'd love to hear from you!</p>
+        <a class="button light-button" href="mailto:rojina@mit.edu">Say hello <span aria-hidden="true">↗</span></a>
+      </div>
+      <nav class="contact-links" aria-label="Social links">
+        <a href="mailto:rojina@mit.edu"><span>Email</span><span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/rojinaadhikarii"><span>GitHub</span><span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/rojinaadhikarii"><span>LinkedIn</span><span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-year>2026</span> Rojina Adhikari</p>
+      <a href="#top" class="back-top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
   </footer>
-</body>
+  </body>
 </html>
