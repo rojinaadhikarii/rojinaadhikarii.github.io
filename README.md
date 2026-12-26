@@ -1,13 +1,17 @@
 # Rojina Adhikari's Portfolio
 
-[Visit my portfolio](https://rojinaadhikarii.github.io/)
+Personal portfolio showcasing my work across software engineering, applied AI, and research.
 
-I’m an MIT student studying AI and mathematical economics. This site brings together my software projects, research, and experience.
+I'm an MIT undergraduate studying artificial intelligence and mathematical economics, interested in building technology that solves real-world problems.
 
-## About the site
+**[Explore my portfolio ↗](https://rojinaadhikarii.github.io/)**
 
-Built with HTML, CSS, and vanilla JavaScript and hosted on GitHub Pages. To preview it locally, clone the repository and open `index.html` in your browser.
+## Built with
 
-## Contact
+HTML · CSS · JavaScript · hosted on GitHub Pages
+
+Designed and developed from scratch with responsive layouts, interactive elements, and custom animations.
+
+## Connect
 
 [Email](mailto:rojina@mit.edu) · [LinkedIn](https://www.linkedin.com/in/rojinaadhikarii)
